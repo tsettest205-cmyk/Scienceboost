@@ -1,0 +1,29 @@
+.work .side[href="#epreuves"]{white-space:normal;line-height:1.1}
+.work .papers .tabs,.paperActions{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.work .papers .tabs button{flex:1 1 150px;justify-content:center;white-space:normal}
+.papers .paperActions{margin-top:auto}
+.papers h2,.papers h3,.papers b,.revReview p,.clearBanner h1,.paperForm label{overflow-wrap:anywhere}
+.papers .revReview>section{margin-top:14px}
+.paperForm .paperFields{min-width:0;display:grid;gap:10px;padding:14px;margin:10px 0;border-radius:14px;border:1px solid #cbdafa}
+.paperForm fieldset button,#paperError{color:#b52240}
+.paperForm label{margin:0}
+#paperItems{counter-reset:question}
+.paperFields legend:after{counter-increment:question;content:' ' counter(question)}
+.work .papers .exam bdi{font-size:18px}
+.work .papers .exam h2[dir=auto],.work .papers .exam bdi{line-height:1.6}
+#paperTime{background:#e5eeff;padding:6px 14px;color:#154bb3;border-radius:16px}
+@media(max-width:620px){.work .papers .tabs button{flex:1 1 42%;font-size:14px;padding:10px 6px}.work .papers .tabs{margin:0}.work .papers .revTop label{margin:0}.paperForm{gap:12px}}
+.work .agendaNav{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.work .agendaNav .btn{padding:11px 18px;justify-content:center;white-space:normal;text-align:center}
+.work .schedule .dateCard{display:grid;grid-template-columns:1.15fr 1.4fr 1fr;gap:20px;align-items:center;border-left:5px solid var(--ink)}
+.dateBlock,.eventButtons{display:flex;gap:12px;align-items:center}
+.dateBlock svg{width:42px;height:42px;background:var(--tint);color:var(--ink);padding:9px;border-radius:14px;flex:none}
+.eventInfo{overflow-wrap:anywhere}
+.eventButtons{flex-wrap:wrap;justify-content:flex-end;gap:6px}
+.eventButtons button{font-size:14px}
+.rev.eventForm{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.eventForm .whole{grid-column:1/-1}
+.eventForm label{margin:0}
+#agendaError{color:#9e183b}
+@media(max-width:1050px){.work .schedule .dateCard{grid-template-columns:1fr 1fr}.eventButtons{grid-column:1/-1;justify-content:start}}
+@media(max-width:650px){.work .schedule .dateCard,.rev.eventForm{grid-template-columns:1fr;gap:12px}.work .agendaNav{display:grid;grid-template-columns:1fr 1fr;gap:7px}.work .agendaNav .btn{padding:10px 4px;font-size:14px}.schedule .revTop label{margin:0}.eventButtons button{padding:9px 12px}}
